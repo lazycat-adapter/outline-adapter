@@ -1,0 +1,34 @@
+version: 2
+source:
+    kind: git
+    version: 1.14.1
+    ref: refs/tags/v1.14.1
+    revision: 6172afe9824a23a953f1622ab20aaaae26f31b7d
+    tag: v1.14.1
+fingerprint: sha256:4fe6b09421c693ccb795bc4c158045988e8999bf1c1661c68386b0808f1b6e12
+status: packaged
+images:
+    - id: outline
+      source_ref: docker.io/outlinewiki/outline:1.14.1@sha256:0935558fdd640b537a0381c02ab62d8a51cc8225c297ce601fa9203da1ee369f
+      source_digest: sha256:0935558fdd640b537a0381c02ab62d8a51cc8225c297ce601fa9203da1ee369f
+      runtime_ref: registry.lazycat.cloud/peter/outlinewiki/outline:78cbfedf0a71b6b3
+application:
+    package: cloud.lazycat.app.outline
+    version: 1.14.2
+    lpk_sha256: 0b6f986396b98d63144a89c42d03464ced499821f5816aefac37ae65a1e6d3af
+    changelog: |-
+        Upstream 1.14.2
+        ## What's Changed
+
+        ### Fixes
+        * Collaboration disconnects when two users open the same document in https://github.com/outline/outline/pull/15144
+        * Align shares.update credential checks with shares.create in https://github.com/outline/outline/pull/15131
+        * Save a pending title change when the page unloads n https://github.com/outline/outline/pull/15132
+        * Check user role when applying document ownership in https://github.com/outline/outline/pull/15137
+        * Show documents in a new collection to its creator at once in https://github.com/outline/outline/pull/15138
+        * Nest a pasted list that is a direct child of another list in https://github.com/outline/outline/pull/15139
+        * Paste and import pre blocks as code blocks in https://github.com/outline/outline/pull/15140
+        * Use word-prefix matching for emoji and icon search in https://github.com/outline/outline/pull/15119
+
+        **Full Changelog**: https://github.com/outline/outline/compare/v1.14.0...v1.14.1
+packaged_at: 2026-12-25T11:43:49.205560581Z
